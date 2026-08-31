@@ -1,0 +1,22 @@
+{
+  "id": "/",
+  "name": "المرصد الجزائري لحرائق الغابات والكوارث",
+  "short_name": "مرصد الجزائر",
+  "description": "منصة مجتمعية لرصد ومتابعة حرائق الغابات والكوارث في شمال إفريقيا",
+  "lang": "ar",
+  "dir": "rtl",
+  "categories": ["utilities", "navigation"],
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0505",
+  "theme_color": "#dc2626",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

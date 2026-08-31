@@ -1,0 +1,27 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.log
+.env
+.env.local
+firebase-applet-config.json
+firebase-service-account.json
+*-service-account.json
+conversations.json
+user.json
+assets/
+android/release.keystore
+android/local.properties
+*.keystore
+*.jks
+
+start-server.ps1
+
+# Android build outputs
+android/.gradle/
+android/build/
+android/app/build/
+android/.idea/
+android/captures/
+android/.kotlin/
